@@ -121,7 +121,7 @@ logger.info(f"Base URL: {host}/serving-endpoints")
 # Generate image with base64 response
 response = client.images.generate(
     model=ENDPOINT_NAME,
-    prompt="Two cats wearing superhero capes in a sunny garden",
+    prompt="Two dogs wearing databricks collars in a sunny park",
     n=1,  # Number of images to generate
     style="vivid",  # Options: "vivid" or "natural"
     quality="standard",  # Options: "standard" or "hd"
@@ -162,7 +162,7 @@ logger.info(f"Image format: {image.format}")
 # Generate image with URL response (temporary access)
 response_url = client.images.generate(
     model=ENDPOINT_NAME,
-    prompt="A futuristic data center with glowing servers",
+    prompt="A studious student learning about LLMOps in a cozy library",
     n=1,
     style="vivid",
     quality="standard",
